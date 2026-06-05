@@ -25,11 +25,13 @@
 		69C600B2434A2B264EC46322 /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1B4DB5ADCC554CD9141075 /* Movie.swift */; };
 		73DF594DC74EE38DF6A19FE7 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 6B2485322AA94DBC0296A712 /* SDWebImage */; };
 		76570B706C26D316B1AF4151 /* ReviewRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C363E8D0AE7A5FF37D942846 /* ReviewRowView.swift */; };
+		768C425ABF167963691C4759 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6A00027ADD745ED5325DE519 /* LaunchScreen.storyboard */; };
 		7AF9D65CADC7F05EE0F8D3C8 /* GenreListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE793C7FF96195AD8DDF5035 /* GenreListPresenter.swift */; };
 		7E9BB1917503F034CF4F8F89 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B89A75D1E5EB1AEA35255D /* AppDelegate.swift */; };
 		81204FF3F93D8FCBD7143C5C /* MovieListContracts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B7A120C0436512CA12337C /* MovieListContracts.swift */; };
 		822ECCAA3F83EE4A3B2F8552 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EBA911D7299E4D48E4B8A17 /* SceneDelegate.swift */; };
 		84F6820951827BB214569EC3 /* GenreCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF28E30CD4EEE44172889C5 /* GenreCell.swift */; };
+		90365E4DEC3BD93B80799148 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D6C723C5F353D989B1683A73 /* Assets.xcassets */; };
 		966D5CBB3F9CFB9D7E353651 /* MovieListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9156DABB8E96F7EC5D9BAEE5 /* MovieListPresenter.swift */; };
 		98E1E4988DE38C76D31B2379 /* MovieDetailPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5B99F40E8DFC5200C071CDE /* MovieDetailPresenter.swift */; };
 		997DC01E87D2DDC24E455006 /* MovieListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B92148D27E0F9874BCB42E92 /* MovieListViewController.swift */; };
@@ -70,6 +72,7 @@
 		5D84FBDFE3C1240A6DD24182 /* Video.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Video.swift; sourceTree = "<group>"; };
 		6616A3E5AFDFD3278F47253A /* MockMovieDetailInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockMovieDetailInteractor.swift; sourceTree = "<group>"; };
 		6656B9DA138FDDD201F50927 /* UIViewController+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Extension.swift"; sourceTree = "<group>"; };
+		6A00027ADD745ED5325DE519 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		6BE6DB4C4D121F41D04693E3 /* MovieCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieCell.swift; sourceTree = "<group>"; };
 		6CE830A3411E1FFBF285379D /* MovieDetailRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailRouter.swift; sourceTree = "<group>"; };
 		6F7F4DE77D742ADA502101DE /* GenreListRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreListRouter.swift; sourceTree = "<group>"; };
@@ -95,6 +98,7 @@
 		D169ED7B35D911A66844CF61 /* MovieAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MovieAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D5B99F40E8DFC5200C071CDE /* MovieDetailPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailPresenter.swift; sourceTree = "<group>"; };
 		D6141B1746CBCBA44D4246F7 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		D6C723C5F353D989B1683A73 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		DDE15D2AF936BBFB4C424B95 /* GenreListPresenterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreListPresenterTests.swift; sourceTree = "<group>"; };
 		EA897855FDA4D5BBC9608C81 /* ErrorStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorStateView.swift; sourceTree = "<group>"; };
 		EC96CC65BDF825A5FF8239B0 /* MockMovieListInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockMovieListInteractor.swift; sourceTree = "<group>"; };
@@ -311,7 +315,9 @@
 			isa = PBXGroup;
 			children = (
 				C7B89A75D1E5EB1AEA35255D /* AppDelegate.swift */,
+				D6C723C5F353D989B1683A73 /* Assets.xcassets */,
 				0FCC29EC2ED14F015715CCD2 /* Info.plist */,
+				6A00027ADD745ED5325DE519 /* LaunchScreen.storyboard */,
 				7EBA911D7299E4D48E4B8A17 /* SceneDelegate.swift */,
 				565B1833E8A78EB2D6FD11C3 /* Core */,
 				51FD305A303534EFA3910DE1 /* Data */,
@@ -394,6 +400,7 @@
 			buildConfigurationList = 9FFAA2334C806188DCFA3F04 /* Build configuration list for PBXNativeTarget "MovieApp" */;
 			buildPhases = (
 				29405C30FD0E292177829DD4 /* Sources */,
+				65AD12B0684C46285CDA4518 /* Resources */,
 				6638AD87FA2DBDA6DC358797 /* Frameworks */,
 			);
 			buildRules = (
@@ -459,6 +466,18 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		65AD12B0684C46285CDA4518 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90365E4DEC3BD93B80799148 /* Assets.xcassets in Resources */,
+				768C425ABF167963691C4759 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		29405C30FD0E292177829DD4 /* Sources */ = {
@@ -529,6 +548,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 6M824Q9E5W;
@@ -550,6 +570,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 6M824Q9E5W;
