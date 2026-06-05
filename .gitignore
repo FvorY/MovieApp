@@ -1,0 +1,11 @@
+.DS_Store
+*.xcworkspace
+xcuserdata/
+DerivedData/
+.build/
+*.resolved
+Pods/
+.swiftpm/
+*.ipa
+*.dSYM.zip
+*.dSYM

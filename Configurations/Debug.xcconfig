@@ -1,0 +1,4 @@
+// Debug Configuration
+// Replace the value below with your TMDB API key
+// Get yours at: https://www.themoviedb.org/settings/api
+TMDB_API_KEY = 21ce2d067b6e7d26de51d81c333effcf
